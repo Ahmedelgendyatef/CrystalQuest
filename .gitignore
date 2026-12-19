@@ -1,0 +1,12 @@
+# Unity generated folders (do NOT submit these in the project zip)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Bb]uild/
+[Bb]uilds/
+UserSettings/
+*.csproj
+*.unityproj
+*.sln
+*.log
